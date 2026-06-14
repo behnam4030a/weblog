@@ -1,0 +1,47 @@
+{
+  "blogs": [
+    {
+      "id": "IA3bPetlRmo",
+      "title": "پست اول",
+      "date": "2026-06-13T09:12:48.735Z",
+      "content": "سلام دنیا ",
+      "userId": "3",
+      "reactions": {
+        "like": 0,
+        "hooray": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      }
+    },
+    {
+      "id": "nzKEkE2Jy2w",
+      "title": "پست دوم",
+      "date": "2026-06-13T09:12:39.079Z",
+      "content": "سلام دنیا چطوری دنیا خوبی ؟",
+      "userId": "1",
+      "reactions": {
+        "like": 0,
+        "hooray": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      }
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "fullName": "بهنام بیجاری"
+    },
+    {
+      "fullName": "عارف اختری",
+      "id": "2"
+    },
+    {
+      "fullName": "حسین اکبرپور",
+      "id": "3"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
